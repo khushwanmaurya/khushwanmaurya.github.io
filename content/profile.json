@@ -1,0 +1,86 @@
+{
+  "fullName": "Khushwant Maurya",
+  "heroIntro": "B.Tech student in Electronics (IoT) at J.C. Bose University of Science & Technology, building embedded systems and connected hardware. I work across firmware, PCB design, sensor integration and product validation.",
+  "location": "Faridabad, Haryana, India",
+  "email": "khushwanmaurya@gmail.com",
+  "profilePhoto": "/Project_and_myPics/khush_pic.jpg",
+  "resumeFile": "/My_Resume.pdf",
+  "about": "I am a B.Tech student in Electronics (Internet of Things) at J.C. Bose University of Science & Technology, YMCA. My work centres on hardware-first embedded systems: designing circuits and PCBs, developing microcontroller firmware, integrating sensors and communication interfaces, and validating complete prototypes.\n\nI have worked on connected healthcare, autonomous mobility and energy-monitoring projects, alongside internships in embedded product development and industrial electrical systems. I enjoy taking an idea from an initial system design through implementation, debugging and demonstration.",
+  "github": "https://github.com/khushwanmaurya",
+  "linkedin": "https://www.linkedin.com/in/khushwant-maurya/",
+  "youtube": "https://www.youtube.com/channel/UC4uo_xUBZxcucsryk6C2rtQ",
+  "instagram": "https://www.instagram.com/khushwanmaurya/",
+  "education": {
+    "degree": "B.Tech · Electronics (Internet of Things)",
+    "university": "J.C. Bose University of Science & Technology, YMCA",
+    "years": "2023–2027",
+    "location": "Faridabad, India"
+  },
+  "skills": [
+    {
+      "group": "Embedded & firmware",
+      "items": [
+        "Embedded C",
+        "C Programming",
+        "ESP32",
+        "STM32",
+        "Arduino",
+        "Microcontrollers",
+        "UART"
+      ]
+    },
+    {
+      "group": "Hardware & PCB",
+      "items": [
+        "KiCad",
+        "EasyEDA",
+        "PCB Design",
+        "Circuit Design",
+        "Hardware Debugging",
+        "Sensor Interfacing"
+      ]
+    },
+    {
+      "group": "IoT & interfaces",
+      "items": [
+        "IoT Development",
+        "Flutter",
+        "Firebase",
+        "HTTP / REST API",
+        "DWIN DGUS HMI",
+        "System Integration"
+      ]
+    }
+  ],
+  "leadership": [
+    "Founder & Administrator · EE (IoT) Brahmastra Drive",
+    "Session Head · Vivekananda Manch",
+    "Student Member · Institution of Engineers (India)",
+    "Active Member · IEEE Student Branch"
+  ],
+  "languages": [
+    "English",
+    "Hindi",
+    "German (A1)"
+  ],
+  "heroHeadline": "I build connected hardware that",
+  "heroHeadlineAccent": "solves real problems.",
+  "stats": [
+    {
+      "value": "8+",
+      "label": "Hackathon awards & recognitions"
+    },
+    {
+      "value": "04",
+      "label": "National research presentations"
+    },
+    {
+      "value": "03",
+      "label": "Featured engineering projects"
+    },
+    {
+      "value": "02",
+      "label": "Industry internship domains"
+    }
+  ]
+}

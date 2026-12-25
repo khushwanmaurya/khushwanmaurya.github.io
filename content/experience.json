@@ -1,0 +1,35 @@
+{
+  "experience": [
+    {
+      "role": "Embedded Systems Intern",
+      "company": "Techno Trendz",
+      "domain": "Consumer Electronics / Appliances",
+      "period": "2025–2026",
+      "visible": true,
+      "summary": "Worked in an industrial R&D environment on embedded firmware, display interfaces, hardware-software integration and product validation.",
+      "contributions": [
+        "Developed embedded HMI screens using DWIN DGUS and configured UART communication with ESP32.",
+        "Integrated display firmware, icons, animations, gauges and touch-based controls.",
+        "Worked with ESP32, Arduino and Embedded C for peripheral interfacing and hardware development.",
+        "Designed schematics and PCB layouts using KiCad, and tested camera PCBs and sensor modules.",
+        "Debugged hardware-software integration issues and validated functionality through iterative testing."
+      ],
+      "skills": ["ESP32", "STM32", "Embedded C", "DWIN DGUS", "UART", "KiCad", "PCB Testing", "Product Validation"]
+    },
+    {
+      "role": "Electrical Wireman Intern",
+      "company": "BCH Electric Limited",
+      "domain": "Electrical / Switchgear",
+      "period": "2025",
+      "visible": true,
+      "summary": "Completed a paid industrial internship in Faridabad, gaining practical exposure to control-panel assembly, electrical drawings and industrial wiring.",
+      "contributions": [
+        "Performed industrial electrical panel wiring and control-panel assembly.",
+        "Interpreted electrical and wiring diagrams for panel implementation.",
+        "Worked with MCBs, MCCBs, relays, starters and industrial control equipment.",
+        "Supported panel-assembly work associated with SAIL, BHEL and government irrigation projects."
+      ],
+      "skills": ["Industrial Wiring", "Electrical Safety", "Control Panels", "MCB / MCCB", "Relay Logic", "Troubleshooting"]
+    }
+  ]
+}

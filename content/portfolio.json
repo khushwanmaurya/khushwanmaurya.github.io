@@ -1,0 +1,513 @@
+{
+  "profile": {
+    "fullName": "Khushwant Maurya",
+    "heroIntro": "B.Tech student in Electronics (IoT) at J.C. Bose University of Science & Technology, building embedded systems and connected hardware. I work across firmware, PCB design, sensor integration and product validation.",
+    "location": "Faridabad, Haryana, India",
+    "email": "khushwanmaurya@gmail.com",
+    "profilePhoto": "/Project_and_myPics/khush_pic.jpg",
+    "resumeFile": "/My_Resume.pdf",
+    "about": "I am a B.Tech student in Electronics (Internet of Things) at J.C. Bose University of Science & Technology, YMCA. My work centres on hardware-first embedded systems: designing circuits and PCBs, developing microcontroller firmware, integrating sensors and communication interfaces, and validating complete prototypes.\n\nI have worked on connected healthcare, autonomous mobility and energy-monitoring projects, alongside internships in embedded product development and industrial electrical systems. I enjoy taking an idea from an initial system design through implementation, debugging and demonstration.",
+    "github": "https://github.com/khushwanmaurya",
+    "linkedin": "https://www.linkedin.com/in/khushwant-maurya/",
+    "youtube": "https://www.youtube.com/channel/UC4uo_xUBZxcucsryk6C2rtQ",
+    "instagram": "https://www.instagram.com/khushwanmaurya/",
+    "education": {
+      "degree": "B.Tech · Electronics (Internet of Things)",
+      "university": "J.C. Bose University of Science & Technology, YMCA",
+      "years": "2023–2027",
+      "location": "Faridabad, India"
+    },
+    "skills": [
+      {
+        "group": "Embedded & firmware",
+        "items": [
+          "Embedded C",
+          "C Programming",
+          "ESP32",
+          "STM32",
+          "Arduino",
+          "Microcontrollers",
+          "UART"
+        ]
+      },
+      {
+        "group": "Hardware & PCB",
+        "items": [
+          "KiCad",
+          "EasyEDA",
+          "PCB Design",
+          "Circuit Design",
+          "Hardware Debugging",
+          "Sensor Interfacing"
+        ]
+      },
+      {
+        "group": "IoT & interfaces",
+        "items": [
+          "IoT Development",
+          "Flutter",
+          "Firebase",
+          "HTTP / REST API",
+          "DWIN DGUS HMI",
+          "System Integration"
+        ]
+      }
+    ],
+    "leadership": [
+      "Founder & Administrator · EE (IoT) Brahmastra Drive",
+      "Session Head · Vivekananda Manch",
+      "Student Member · Institution of Engineers (India)",
+      "Active Member · IEEE Student Branch"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "German (A1)"
+    ],
+    "heroHeadline": "I build connected hardware that",
+    "heroHeadlineAccent": "solves real problems.",
+    "stats": [
+      {
+        "value": "8+",
+        "label": "Hackathon awards & recognitions"
+      },
+      {
+        "value": "04",
+        "label": "National research presentations"
+      },
+      {
+        "value": "03",
+        "label": "Featured engineering projects"
+      },
+      {
+        "value": "02",
+        "label": "Industry internship domains"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "title": "IoT-Based Smart Medicine Dispenser",
+      "category": "Healthcare automation",
+      "team": "Team of 2",
+      "featured": true,
+      "visible": true,
+      "summary": "An ESP32-based medicine-dispensing prototype that combines real-time scheduling, embedded actuation and a Flutter mobile application to support organised medication delivery.",
+      "challenge": "Design a compact embedded system that can keep medicine compartments organised and dispense scheduled doses with clear local and mobile feedback.",
+      "contribution": "Contributed to the embedded firmware, hardware-software integration, peripheral interfacing, PCB design and mobile-app integration as part of a two-member team.",
+      "implementation": "Integrated an ESP32, RTC-based scheduling, servo actuation, sensors, LCD and buzzer, with a Flutter application for remote scheduling. Designed the custom PCB using KiCad / EasyEDA and carried out assembly, debugging and validation.",
+      "outcome": "The project became the team's flagship healthcare automation prototype and received recognition at hackathons and technical competitions. It was also presented at national technical events. This is an academic prototype, not a certified medical device.",
+      "technologies": [
+        "ESP32",
+        "Embedded C",
+        "RTC",
+        "Servo Control",
+        "PCB Design",
+        "Flutter",
+        "IoT"
+      ],
+      "visualCaption": "ESP32 / RTC / SERVO\nSCHEDULING / MOBILE APP",
+      "coverImage": "/Project_and_myPics/IMG-20251017-WA0020.jpg",
+      "imageAlt": "Aarogya Catalysts IoT medicine dispenser prototype",
+      "gallery": [],
+      "repoUrl": "https://github.com/khushwanmaurya/Aarogya_Catalysts",
+      "videoUrl": "",
+      "liveUrl": "",
+      "publicationUrl": ""
+    },
+    {
+      "title": "Smart Autonomous Vehicle",
+      "category": "Embedded mobility",
+      "team": "Individual project",
+      "featured": false,
+      "visible": true,
+      "summary": "A four-wheel autonomous vehicle prototype built around ESP32, multi-sensor integration, motor control and a Wi-Fi dashboard for real-time monitoring and remote operation.",
+      "challenge": "Bring sensing, motion control, communication and safety functions together in one mobile embedded platform.",
+      "contribution": "Developed the prototype and system architecture, integrated the sensing and motor-control subsystems, and built the web dashboard for monitoring and control.",
+      "implementation": "Integrated ESP32, ultrasonic sensing, MPU6050, ESP32-CAM, GSM/GPRS communication and an L298N motor-control stage. Added obstacle detection, emergency-stop behaviour and Wi-Fi dashboard functions. Designed the circuit architecture in KiCad.",
+      "outcome": "Demonstrated the integration of embedded control, multi-sensor perception, wireless communication and browser-based monitoring in a working vehicle prototype.",
+      "technologies": [
+        "ESP32",
+        "MPU6050",
+        "Ultrasonic Sensors",
+        "GSM/GPRS",
+        "Motor Control",
+        "KiCad",
+        "Web Dashboard"
+      ],
+      "visualCaption": "SENSORS / MOTION\nCONTROL / TELEMETRY",
+      "coverImage": "",
+      "imageAlt": "Smart autonomous vehicle prototype",
+      "gallery": [],
+      "repoUrl": "https://github.com/khushwanmaurya/smart-autonomous-vehicle-esp32",
+      "videoUrl": "",
+      "liveUrl": "",
+      "publicationUrl": ""
+    },
+    {
+      "title": "Smart Energy Meter · IoT",
+      "category": "Energy monitoring",
+      "team": "Individual project",
+      "featured": false,
+      "visible": true,
+      "summary": "An ESP32-based monitoring and automation system for measuring electrical parameters and presenting live data through a Wi-Fi-connected dashboard.",
+      "challenge": "Acquire voltage and current measurements, calculate useful electrical parameters and use motion detection to automate a connected load.",
+      "contribution": "Designed and integrated the sensing hardware, firmware, display, relay-control logic and wireless data flow.",
+      "implementation": "Interfaced ZMPT101B voltage and SCT-013 current sensors, PIR sensing, relay control and a 16×2 I2C LCD. Developed Embedded C firmware for ADC processing, power calculations, Wi-Fi communication and HTTP/JSON data transfer.",
+      "outcome": "Built a practical IoT energy-monitoring prototype combining electrical measurement, local display, motion-based switching and remote data visibility.",
+      "technologies": [
+        "ESP32",
+        "ZMPT101B",
+        "SCT-013",
+        "PIR Sensor",
+        "Relay Control",
+        "Wi-Fi",
+        "HTTP / JSON"
+      ],
+      "visualCaption": "VOLTAGE / CURRENT\nMEASUREMENT / CONTROL",
+      "coverImage": "",
+      "imageAlt": "Smart energy meter prototype",
+      "gallery": [],
+      "repoUrl": "https://github.com/khushwanmaurya/Smart-Energy-Meter-IoT",
+      "videoUrl": "",
+      "liveUrl": "",
+      "publicationUrl": ""
+    },
+    {
+      "title": "Digital Clock — Custom 7-Segment Display",
+      "category": "Embedded hardware & PCB fabrication",
+      "team": "Individual project",
+      "featured": false,
+      "visible": true,
+      "summary": "A digital clock built around an Arduino Nano and DS3231 real-time clock, using a custom common-anode seven-segment display and a hand-fabricated PCB.",
+      "challenge": "Build a standalone timekeeping device with a clear display and a practical method for setting the time.",
+      "contribution": "Designed the circuit and PCB, fabricated the board using toner-transfer methods, integrated the RTC and developed the button-based time-setting interface.",
+      "implementation": "Arduino Nano, DS3231 RTC, custom common-anode seven-segment display, push-button interface and a toner-transfer PCB.",
+      "outcome": "A working standalone clock demonstrating embedded timing, display driving, PCB design and hands-on fabrication.",
+      "technologies": [
+        "Arduino Nano",
+        "DS3231 RTC",
+        "7-Segment Display",
+        "PCB Fabrication",
+        "Embedded C"
+      ],
+      "visualCaption": "ARDUINO / DS3231\nCUSTOM DISPLAY / PCB",
+      "coverImage": "/Project_and_myPics/IMG_20250522_054622_275.jpg",
+      "imageAlt": "Custom digital clock project",
+      "gallery": [],
+      "repoUrl": "",
+      "videoUrl": "",
+      "liveUrl": "",
+      "publicationUrl": ""
+    },
+    {
+      "title": "Function Generator using Op-Amps",
+      "category": "Analog electronics",
+      "team": "Individual project",
+      "featured": false,
+      "visible": true,
+      "summary": "An analog function generator designed to produce sine, triangular and square-wave outputs using operational amplifiers.",
+      "challenge": "Explore waveform generation and signal conditioning through a practical analog circuit.",
+      "contribution": "Designed and assembled the circuit, tested the waveform outputs and used the build to reinforce analog electronics concepts.",
+      "implementation": "Operational-amplifier stages configured for waveform generation and signal conditioning.",
+      "outcome": "A lab-oriented analog electronics build demonstrating circuit design, practical assembly and test-based learning.",
+      "technologies": [
+        "Operational Amplifiers",
+        "Analog Electronics",
+        "Waveform Generation",
+        "Circuit Design"
+      ],
+      "visualCaption": "OP-AMP / ANALOG\nSIGNAL GENERATION",
+      "coverImage": "/Project_and_myPics/1743007880797.jpg",
+      "imageAlt": "Op-amp function generator project",
+      "gallery": [],
+      "repoUrl": "",
+      "videoUrl": "",
+      "liveUrl": "",
+      "publicationUrl": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Embedded Systems Intern",
+      "company": "Techno Trendz",
+      "domain": "Consumer Electronics / Appliances",
+      "period": "2025–2026",
+      "visible": true,
+      "summary": "Worked in an industrial R&D environment on embedded firmware, display interfaces, hardware-software integration and product validation.",
+      "contributions": [
+        "Developed embedded HMI screens using DWIN DGUS and configured UART communication with ESP32.",
+        "Integrated display firmware, icons, animations, gauges and touch-based controls.",
+        "Worked with ESP32, Arduino and Embedded C for peripheral interfacing and hardware development.",
+        "Designed schematics and PCB layouts using KiCad, and tested camera PCBs and sensor modules.",
+        "Debugged hardware-software integration issues and validated functionality through iterative testing."
+      ],
+      "skills": [
+        "ESP32",
+        "STM32",
+        "Embedded C",
+        "DWIN DGUS",
+        "UART",
+        "KiCad",
+        "PCB Testing",
+        "Product Validation"
+      ]
+    },
+    {
+      "role": "Electrical Wireman Intern",
+      "company": "BCH Electric Limited",
+      "domain": "Electrical / Switchgear",
+      "period": "2025",
+      "visible": true,
+      "summary": "Completed a paid industrial internship in Faridabad, gaining practical exposure to control-panel assembly, electrical drawings and industrial wiring.",
+      "contributions": [
+        "Performed industrial electrical panel wiring and control-panel assembly.",
+        "Interpreted electrical and wiring diagrams for panel implementation.",
+        "Worked with MCBs, MCCBs, relays, starters and industrial control equipment.",
+        "Supported panel-assembly work associated with SAIL, BHEL and government irrigation projects."
+      ],
+      "skills": [
+        "Industrial Wiring",
+        "Electrical Safety",
+        "Control Panels",
+        "MCB / MCCB",
+        "Relay Logic",
+        "Troubleshooting"
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "Smart Autonomous Car System",
+      "type": "Poster paper presentation",
+      "event": "5th National Quality Convention · Institution of Engineers (India)",
+      "date": "May 2026",
+      "mentor": "Dr. Rohit Tripathi",
+      "visible": true,
+      "summary": "Presented an embedded and IoT-enabled autonomous vehicle concept integrating sensor-based navigation, camera monitoring, GPS tracking, automated parking, remote monitoring and safety functions.",
+      "linkUrl": ""
+    },
+    {
+      "title": "FarmBot — Intelligent Soil Monitoring and Crop Yield Prediction",
+      "type": "Research & poster presentation",
+      "event": "National Seminar on Smart & Sustainable Agriculture (SSAAB-2026)",
+      "date": "April 2026",
+      "mentor": "Dr. Rohit Tripathi & Rachana Dhir",
+      "visible": true,
+      "summary": "Presented an ESP32-based smart agriculture system concept using environmental sensing and IoT monitoring to collect agricultural data for informed decision-making and crop-yield analysis.",
+      "linkUrl": ""
+    },
+    {
+      "title": "Smart IoT-Based Medicine Dispenser Machine",
+      "type": "Poster paper presentation",
+      "event": "40th National Convention of Electronics and Telecommunication Engineers (NCET-2025)",
+      "date": "December 2025",
+      "mentor": "Dr. Rohit Tripathi",
+      "visible": true,
+      "summary": "Presented the ESP32-based healthcare automation prototype, including RTC scheduling, dispensing hardware, sensor integration, a custom PCB and a Flutter-based mobile application.",
+      "linkUrl": ""
+    },
+    {
+      "title": "Smart Medicine Dispenser System for Automated Healthcare under Viksit Bharat 2047 Vision",
+      "type": "Poster paper presentation",
+      "event": "One Day Seminar — Viksit Bharat: Role of Engineers, Educators and Society",
+      "date": "",
+      "mentor": "Dr. Rohit Tripathi",
+      "visible": true,
+      "summary": "Presented an IoT-enabled automated healthcare system combining embedded control, RTC-based scheduling, servo actuation, sensor interfacing and a Flutter mobile application.",
+      "linkUrl": ""
+    }
+  ],
+  "events": [
+    {
+      "title": "Counter-UAV (Anti-Drone) Solution Training Programme",
+      "type": "10-day hands-on training",
+      "organisation": "J.C. Bose University of Science & Technology, YMCA",
+      "date": "August 2026",
+      "location": "Faridabad, India",
+      "visible": true,
+      "description": "Completed practical training covering RF signal detection, GNSS technology, antenna systems, drone detection, counter-UAV integration and live demonstrations.",
+      "linkUrl": ""
+    },
+    {
+      "title": "Robotic Operations & Application",
+      "type": "40-hour value-added course",
+      "organisation": "Department of Mechanical Engineering, J.C. Bose University of Science & Technology, YMCA",
+      "date": "",
+      "location": "Faridabad, India",
+      "visible": true,
+      "description": "Completed training on robot programming and operations, industrial automation, sensors, actuators, robotic manipulators and practical industrial applications.",
+      "linkUrl": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "1st Prize — Nimesha Hardware Hackathon",
+      "organisation": "GGSIPU",
+      "year": "",
+      "prize": "$600 / approx. ₹52,000",
+      "visible": true
+    },
+    {
+      "title": "1st Prize — IDEATHON 2026",
+      "organisation": "J.C. Bose University of Science & Technology",
+      "year": "2026",
+      "prize": "₹11,000",
+      "visible": true
+    },
+    {
+      "title": "1st Prize — Aravali College Hackathon",
+      "organisation": "Aravali College",
+      "year": "",
+      "prize": "₹1,100",
+      "visible": true
+    },
+    {
+      "title": "3rd Prize — IIC Project Competition",
+      "organisation": "J.C. Bose University of Science & Technology",
+      "year": "",
+      "prize": "₹5,000",
+      "visible": true
+    },
+    {
+      "title": "3rd Prize — IEI Project Competition",
+      "organisation": "Institution of Engineers (India)",
+      "year": "",
+      "prize": "₹3,500",
+      "visible": true
+    },
+    {
+      "title": "2nd Prize — MSIT Envisage 4.0 Hackathon",
+      "organisation": "MSIT",
+      "year": "",
+      "prize": "Goodies",
+      "visible": true
+    },
+    {
+      "title": "Top 20 Finalist — NexHack National Hackathon",
+      "organisation": "150+ participating teams",
+      "year": "2025",
+      "prize": "Top 20",
+      "visible": true
+    }
+  ],
+  "certificates": [
+    {
+      "title": "2nd Prize — MSIT Envisage 4.0 Hackathon",
+      "issuer": "MSIT",
+      "type": "Award certificate",
+      "detail": "",
+      "description": "Certificate for the second-prize result at MSIT Envisage 4.0.",
+      "validity": "",
+      "score": "",
+      "credentialUrl": "",
+      "documentFile": "/Certificate_pdf/MSIT_Envisage4.0.pdf",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "1st Prize — Aravali IDEATHON",
+      "issuer": "Aravali College",
+      "type": "Award certificate",
+      "detail": "",
+      "description": "Certificate for first prize at the Aravali IDEATHON.",
+      "validity": "",
+      "score": "",
+      "credentialUrl": "",
+      "documentFile": "/Certificate_pdf/Aravali_ideathon.pdf",
+      "previewImage": "/Certificates_Pics/aravali_ideathon_certificate.jpg",
+      "visible": true
+    },
+    {
+      "title": "1st Prize — Nimesha Hardware Hackathon",
+      "issuer": "GGSIPU",
+      "type": "Award certificate",
+      "detail": "",
+      "description": "Certificate for the first-prize result at the Nimesha Hardware Hackathon.",
+      "validity": "",
+      "score": "",
+      "credentialUrl": "",
+      "documentFile": "/Certificate_pdf/Nimesha_Hackathon.pdf",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "Student Member — Institution of Engineers (India)",
+      "issuer": "IEI · Professional Membership",
+      "type": "Membership",
+      "detail": "Valid through February 2032",
+      "description": "Student membership of the Institution of Engineers (India), reflecting engagement with the engineering profession and continued technical development.",
+      "validity": "",
+      "score": "",
+      "credentialUrl": "",
+      "documentFile": "",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "Students’ Chapter Certificate of Membership",
+      "issuer": "Institution of Engineers (India), Kolkata",
+      "type": "Membership",
+      "detail": "Valid through 2027",
+      "description": "Membership of the Students’ Chapter of IEI at J.C. Bose University.",
+      "validity": "",
+      "score": "",
+      "credentialUrl": "",
+      "documentFile": "",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "Artificial Intelligence (AI) for Investments",
+      "issuer": "NPTEL · IIT Kanpur",
+      "type": "Course certificate",
+      "detail": "Aggregate: 52 / 100",
+      "description": "Completed the NPTEL course covering AI applications in financial analysis, prediction and investment decision-making.",
+      "validity": "",
+      "score": "52 / 100",
+      "credentialUrl": "",
+      "documentFile": "",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "Polymer Process Engineering",
+      "issuer": "NPTEL · IIT Roorkee",
+      "type": "Course certificate",
+      "detail": "Aggregate: 67 / 100",
+      "description": "Completed the NPTEL course on polymer materials, processing techniques and industrial applications.",
+      "validity": "",
+      "score": "67 / 100",
+      "credentialUrl": "",
+      "documentFile": "",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "Operations and Supply Chain Management",
+      "issuer": "NPTEL · IIT Madras",
+      "type": "Course certificate",
+      "detail": "Aggregate: 60 / 100",
+      "description": "Completed the NPTEL course covering operations, logistics, inventory management and supply-chain optimisation.",
+      "validity": "",
+      "score": "60 / 100",
+      "credentialUrl": "",
+      "documentFile": "",
+      "previewImage": "",
+      "visible": true
+    },
+    {
+      "title": "Dairy and Food Process and Products Technology",
+      "issuer": "NPTEL · IIT Kharagpur",
+      "type": "Course certificate",
+      "detail": "Aggregate: 69 / 100",
+      "description": "Completed the NPTEL course on food processing, dairy technology, quality and production practices.",
+      "validity": "",
+      "score": "69 / 100",
+      "credentialUrl": "",
+      "documentFile": "",
+      "previewImage": "",
+      "visible": true
+    }
+  ]
+}

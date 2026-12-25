@@ -1,0 +1,44 @@
+{
+  "research": [
+    {
+      "title": "Smart Autonomous Car System",
+      "type": "Poster paper presentation",
+      "event": "5th National Quality Convention · Institution of Engineers (India)",
+      "date": "May 2026",
+      "mentor": "Dr. Rohit Tripathi",
+      "visible": true,
+      "summary": "Presented an embedded and IoT-enabled autonomous vehicle concept integrating sensor-based navigation, camera monitoring, GPS tracking, automated parking, remote monitoring and safety functions.",
+      "linkUrl": ""
+    },
+    {
+      "title": "FarmBot — Intelligent Soil Monitoring and Crop Yield Prediction",
+      "type": "Research & poster presentation",
+      "event": "National Seminar on Smart & Sustainable Agriculture (SSAAB-2026)",
+      "date": "April 2026",
+      "mentor": "Dr. Rohit Tripathi & Rachana Dhir",
+      "visible": true,
+      "summary": "Presented an ESP32-based smart agriculture system concept using environmental sensing and IoT monitoring to collect agricultural data for informed decision-making and crop-yield analysis.",
+      "linkUrl": ""
+    },
+    {
+      "title": "Smart IoT-Based Medicine Dispenser Machine",
+      "type": "Poster paper presentation",
+      "event": "40th National Convention of Electronics and Telecommunication Engineers (NCET-2025)",
+      "date": "December 2025",
+      "mentor": "Dr. Rohit Tripathi",
+      "visible": true,
+      "summary": "Presented the ESP32-based healthcare automation prototype, including RTC scheduling, dispensing hardware, sensor integration, a custom PCB and a Flutter-based mobile application.",
+      "linkUrl": ""
+    },
+    {
+      "title": "Smart Medicine Dispenser System for Automated Healthcare under Viksit Bharat 2047 Vision",
+      "type": "Poster paper presentation",
+      "event": "One Day Seminar — Viksit Bharat: Role of Engineers, Educators and Society",
+      "date": "",
+      "mentor": "Dr. Rohit Tripathi",
+      "visible": true,
+      "summary": "Presented an IoT-enabled automated healthcare system combining embedded control, RTC-based scheduling, servo actuation, sensor interfacing and a Flutter mobile application.",
+      "linkUrl": ""
+    }
+  ]
+}

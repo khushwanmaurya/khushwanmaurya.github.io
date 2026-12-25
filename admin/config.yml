@@ -1,0 +1,140 @@
+backend:
+  name: turbo-github
+  turbo_site_id: 1fbda577-0f4b-4622-9c35-d2ee48aec892
+  branch: main
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+publish_mode: simple
+collections:
+  - name: portfolio
+    label: Portfolio Manager
+    files:
+      - name: content
+        label: All Portfolio Content
+        file: content/portfolio.json
+        fields:
+          - label: Profile
+            name: profile
+            widget: object
+            fields:
+              - {label: Full name, name: fullName, widget: string}
+              - {label: Hero headline, name: heroHeadline, widget: string}
+              - {label: Hero headline accent, name: heroHeadlineAccent, widget: string}
+              - {label: Introduction, name: heroIntro, widget: text}
+              - {label: Location, name: location, widget: string}
+              - {label: Public email, name: email, widget: string}
+              - {label: Profile photograph, name: profilePhoto, widget: image, required: false}
+              - {label: Résumé PDF, name: resumeFile, widget: file, required: false}
+              - {label: About, name: about, widget: text}
+              - {label: GitHub, name: github, widget: string, required: false}
+              - {label: LinkedIn, name: linkedin, widget: string, required: false}
+              - {label: YouTube, name: youtube, widget: string, required: false}
+              - {label: Instagram, name: instagram, widget: string, required: false}
+              - label: Education
+                name: education
+                widget: object
+                fields:
+                  - {label: Degree, name: degree, widget: string}
+                  - {label: University, name: university, widget: string}
+                  - {label: Years, name: years, widget: string}
+                  - {label: Location, name: location, widget: string}
+              - label: Profile statistics
+                name: stats
+                widget: list
+                fields:
+                  - {label: Value, name: value, widget: string}
+                  - {label: Label, name: label, widget: string}
+              - label: Skill groups
+                name: skills
+                widget: list
+                fields:
+                  - {label: Group, name: group, widget: string}
+                  - {label: Skills, name: items, widget: list, field: {label: Skill, name: skill, widget: string}}
+              - {label: Leadership & memberships, name: leadership, widget: list, field: {label: Role, name: role, widget: string}}
+              - {label: Languages, name: languages, widget: list, field: {label: Language, name: language, widget: string}}
+          - label: Projects
+            name: projects
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Category, name: category, widget: string}
+              - {label: Team / role, name: team, widget: string, required: false}
+              - {label: Feature as main project, name: featured, widget: boolean, default: false}
+              - {label: Show on website, name: visible, widget: boolean, default: true}
+              - {label: Short overview, name: summary, widget: text}
+              - {label: Challenge, name: challenge, widget: text, required: false}
+              - {label: My contribution, name: contribution, widget: text, required: false}
+              - {label: Design & implementation, name: implementation, widget: text, required: false}
+              - {label: Results / learning, name: outcome, widget: text, required: false}
+              - {label: Technologies, name: technologies, widget: list, field: {label: Technology, name: technology, widget: string}}
+              - {label: Main project photograph, name: coverImage, widget: image, required: false}
+              - {label: Image description, name: imageAlt, widget: string, required: false}
+              - {label: Repository URL, name: repoUrl, widget: string, required: false}
+              - {label: YouTube / demo URL, name: videoUrl, widget: string, required: false}
+              - {label: Live project URL, name: liveUrl, widget: string, required: false}
+              - {label: Paper URL, name: publicationUrl, widget: string, required: false}
+              - {label: Project gallery, name: gallery, widget: list, field: {label: Photograph, name: image, widget: image}, required: false}
+          - label: Internships & Experience
+            name: experience
+            widget: list
+            summary: "{{fields.role}} · {{fields.company}}"
+            fields:
+              - {label: Role, name: role, widget: string}
+              - {label: Organisation, name: company, widget: string}
+              - {label: Industry / domain, name: domain, widget: string, required: false}
+              - {label: Period, name: period, widget: string, required: false}
+              - {label: Show on website, name: visible, widget: boolean, default: true}
+              - {label: Overview, name: summary, widget: text, required: false}
+              - {label: Contributions, name: contributions, widget: list, field: {label: Contribution, name: contribution, widget: text}}
+              - {label: Skills, name: skills, widget: list, field: {label: Skill, name: skill, widget: string}}
+          - label: Research & Presentations
+            name: research
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Type, name: type, widget: string}
+              - {label: Conference / event, name: event, widget: string}
+              - {label: Date, name: date, widget: string, required: false}
+              - {label: Mentor, name: mentor, widget: string, required: false}
+              - {label: Show on website, name: visible, widget: boolean, default: true}
+              - {label: Summary, name: summary, widget: text}
+              - {label: Paper / poster URL, name: linkUrl, widget: string, required: false}
+          - label: Events & Training
+            name: events
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Type, name: type, widget: string}
+              - {label: Organisation, name: organisation, widget: string}
+              - {label: Date / period, name: date, widget: string, required: false}
+              - {label: Location, name: location, widget: string, required: false}
+              - {label: Show on website, name: visible, widget: boolean, default: true}
+              - {label: Description, name: description, widget: text}
+              - {label: Proof URL, name: linkUrl, widget: string, required: false}
+          - label: Awards & Recognition
+            name: awards
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Award title, name: title, widget: string}
+              - {label: Organisation, name: organisation, widget: string}
+              - {label: Year, name: year, widget: string, required: false}
+              - {label: Prize / distinction, name: prize, widget: string, required: false}
+              - {label: Show on website, name: visible, widget: boolean, default: true}
+          - label: Certificates & Memberships
+            name: certificates
+            widget: list
+            summary: "{{fields.title}} · {{fields.issuer}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Issuer, name: issuer, widget: string}
+              - {label: Type, name: type, widget: string, required: false}
+              - {label: Score / validity / detail, name: detail, widget: string, required: false}
+              - {label: Description / notes, name: description, widget: text, required: false}
+              - {label: Verification URL, name: credentialUrl, widget: string, required: false}
+              - {label: Upload certificate PDF, name: documentFile, widget: file, required: false}
+              - {label: Certificate preview image, name: previewImage, widget: image, required: false}
+              - {label: Show on website, name: visible, widget: boolean, default: true}

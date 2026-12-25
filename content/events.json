@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "title": "Counter-UAV (Anti-Drone) Solution Training Programme",
+      "type": "10-day hands-on training",
+      "organisation": "J.C. Bose University of Science & Technology, YMCA",
+      "date": "August 2026",
+      "location": "Faridabad, India",
+      "visible": true,
+      "description": "Completed practical training covering RF signal detection, GNSS technology, antenna systems, drone detection, counter-UAV integration and live demonstrations.",
+      "linkUrl": ""
+    },
+    {
+      "title": "Robotic Operations & Application",
+      "type": "40-hour value-added course",
+      "organisation": "Department of Mechanical Engineering, J.C. Bose University of Science & Technology, YMCA",
+      "date": "",
+      "location": "Faridabad, India",
+      "visible": true,
+      "description": "Completed training on robot programming and operations, industrial automation, sensors, actuators, robotic manipulators and practical industrial applications.",
+      "linkUrl": ""
+    }
+  ]
+}

@@ -1,241 +1,162 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Khushwant Maurya — Embedded Systems & IoT Portfolio</title>
-  <meta name="description" content="Khushwant Maurya — B.Tech (Electronics, IoT). Embedded systems, hardware prototyping, hackathon winner. Projects, certificates, and contact." />
-  <meta property="og:title" content="Khushwant Maurya — Embedded Systems & IoT" />
-  <meta property="og:description" content="Portfolio of Khushwant Maurya: Embedded Systems, IoT projects, hackathon winner. View projects, certificates, GitHub and contact." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="C:\Users\KHUSHWANT MAURYA\Desktop\portfolio\Project_and_myPics\khush_pic.jpg" />
-  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
-  <style>
-    /* Root theme */
-    :root{
-      --bg:#09121a; --card:#071421; --muted:#9fb0bf; --accent1:#00d4ff; --accent2:#7b61ff;
-      --glass:rgba(255,255,255,0.03); --radius:16px; --max-w:1100px; --gap:20px;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%;margin:0;background:radial-gradient(1200px 600px at 10% 10%, rgba(123,97,255,0.08), transparent), linear-gradient(180deg,var(--bg), #041020);color:#eaf6ff}
-    a{color:inherit}
-    .container{max-width:var(--max-w);margin:36px auto;padding:28px}
-
-    /* Header */
-    header{display:flex;align-items:center;gap:18px}
-    .brand{display:flex;align-items:center;gap:14px}
-    .logo{width:92px;height:92px;border-radius:18px;background:linear-gradient(135deg,var(--accent2),var(--accent1));display:flex;align-items:center;justify-content:center;font-weight:800;color:#021224;font-size:26px;box-shadow:0 10px 40px rgba(11,8,30,0.6)}
-    h1{margin:0;font-size:20px}
-    p.headline{margin:4px 0 0;color:var(--muted);font-size:14px}
-
-    /* Layout grid */
-    .grid{display:grid;grid-template-columns:1fr 360px;gap:var(--gap);margin-top:22px}
-
-    /* Cards */
-    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:var(--radius);padding:18px;box-shadow:0 6px 28px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
-
-    /* About & CTA */
-    .about h2{margin:0 0 8px}
-    .about p{color:var(--muted);line-height:1.6}
-    .cta{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
-    .btn{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#021224;padding:10px 14px;border-radius:12px;font-weight:700;text-decoration:none}
-    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 12px;border-radius:12px;color:var(--muted);text-decoration:none}
-
-    /* Skills */
-    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;color:var(--muted);font-size:13px}
-
-    /* Projects */
-    .projects{display:flex;flex-direction:column;gap:14px;margin-top:12px}
-    .project{display:grid;grid-template-columns:1fr 140px;gap:12px;align-items:center;padding:12px;border-radius:12px;background:linear-gradient(90deg, rgba(255,255,255,0.01), transparent)}
-    .project h3{margin:0;font-size:16px}
-    .project p{margin:6px 0 0;color:var(--muted);font-size:13px}
-    .tech{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--muted)}
-
-    /* Certificates gallery */
-    .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
-    .cert{height:120px;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));cursor:pointer;border:1px solid rgba(255,255,255,0.03)}
-    .cert img{max-width:100%;max-height:100%;object-fit:cover}
-
-    /* Sidebar */
-    aside .profile-pic{width:100%;height:220px;border-radius:12px;background:linear-gradient(135deg,var(--accent2),var(--accent1));display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;color:#021224}
-    .socials{display:flex;gap:10px;margin-top:12px}
-    .socials a{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,0.02);text-decoration:none;color:var(--muted);font-weight:600}
-
-    /* Contact */
-    .contact-row{display:flex;gap:10px;align-items:center;margin-top:12px}
-
-    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
-
-    /* Responsive */
-    @media (max-width:980px){.grid{grid-template-columns:1fr}.profile-pic{height:160px}}
-
-    /* Small animated accent */
-    .accent-wave{position:fixed;right:-120px;bottom:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%, rgba(123,97,255,0.08), transparent 30%), linear-gradient(135deg, rgba(0,212,255,0.06), rgba(123,97,255,0.06));filter:blur(18px);pointer-events:none}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Khushwant Maurya — Embedded Systems and IoT student building connected hardware, embedded firmware, PCB designs and practical engineering prototypes.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Khushwant Maurya | Embedded Systems & IoT">
+  <meta property="og:description" content="Embedded systems, firmware, PCB design and IoT projects. Explore selected work, research, awards and experience.">
+  <title>Khushwant Maurya | Embedded Systems & IoT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:,">
 </head>
 <body>
-  <div class="accent-wave" aria-hidden></div>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <div class="logo">KM</div>
-        <div>
-          <h1>Khushwant Maurya</h1>
-          <p class="headline">B.Tech Electronics (IoT) Student | Embedded Systems Enthusiast | @BCH Intern | Multi-Hackathon Winner | Hardware & IoT Innovator</p>
-        </div>
-      </div>
-      <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
-        <a class="ghost" href="https://github.com/khushwanmaurya" target="_blank">GitHub</a>
-        <a class="ghost" href="https://www.linkedin.com/in/khushwant-maurya/" target="_blank">LinkedIn</a>
-        <a class="ghost" href="https://www.youtube.com/channel/UC4uo_xUBZxcucsryk6C2rtQ" target="_blank">YouTube</a>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Khushwant Maurya home"><span class="wordmark-mark">KM</span><span>KHUSHWANT<br><small>MAURYA</small></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#research">Research</a>
+        <a href="#events">Events</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-contact" href="mailto:khushwanmaurya@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
     </header>
 
-    <div class="grid">
-      <main>
-        <section class="card about">
-          <h2>About — Who I am</h2>
-          <p>I'm a B.Tech student (Electronics — IoT) at J. C. Bose University of Science & Technology, YMCA, Faridabad. I focus on hardware-first embedded systems: PCB design, sensors, ESP32/Arduino firmware and end-to-end IoT integrations. I love turning ideas into working prototypes and iterating fast during hackathons and college projects. My resume and achievements inspired this portfolio. </p>
-
-          <div class="cta">
-            <a class="btn" href="https://github.com/khushwanmaurya" target="_blank">Code on GitHub</a>
-            <a class="btn" href="https://www.youtube.com/channel/UC4uo_xUBZxcucsryk6C2rtQ" target="_blank">Projects on YouTube</a>
-            <a class="ghost" href="mailto:Khushwanmaurya@gmail.com">Khushwanmaurya@gmail.com</a>
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> EMBEDDED SYSTEMS&nbsp; / &nbsp;IoT&nbsp; / &nbsp;HARDWARE</p>
+          <h1 id="hero-title"><span id="hero-headline">I build connected hardware that</span> <em id="hero-headline-accent">solves real problems.</em></h1>
+          <p class="hero-intro" id="hero-intro">Electronics (IoT) student focused on embedded firmware, PCB design and connected prototypes — from healthcare automation to intelligent energy monitoring.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" id="resume-link" href="#" hidden>Download résumé <span aria-hidden="true">↗</span></a>
           </div>
-
-          <div class="skills">
-            <span class="skill">Embedded C</span>
-            <span class="skill">ESP32 & Arduino</span>
-            <span class="skill">PCB Design (EasyEDA)</span>
-            <span class="skill">IoT & Sensors</span>
-            <span class="skill">Git & GitHub</span>
-            <span class="skill">HTML / CSS / JS</span>
-            <span class="skill">Firmware + Hardware</span>
-          </div>
-
-        </section>
-
-        <section class="card" style="margin-top:var(--gap)">
-          <h2>Selected Projects</h2>
-          <div class="projects">
-
-            <article class="project">
-              <div>
-                <h3>Smart Medicine Dispenser (IoT)</h3>
-                <p>6-slot automated dispenser that delivers scheduled pills, logs events to the cloud and integrates with a mobile app. Hardware: ESP32, RTC, stepper motor driver; Firmware: FreeRTOS-style task scheduling and MQTT telemetry.</p>
-                <div class="tech"><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">PCB</span></div>
-                <div style="margin-top:8px"><a class="ghost" href="#" id="med-disp-link">View repo / demo</a></div>
-              </div>
-              <div style="text-align:center"><img src="C:\Users\KHUSHWANT MAURYA\Desktop\portfolio\Project_and_myPics\IMG-20251017-WA0020.jpg" alt="Medicine Dispenser" style="width:100%;border-radius:8px"></div>
-            </article>
-
-            <article class="project">
-              <div>
-                <h3>Digital Clock — Custom 7-seg Display</h3>
-                <p>Custom common-anode 7-seg display driven by Arduino Nano and DS3231 RTC. Designed PCB, etched using toner-transfer, and implemented time-setting UI with buttons.</p>
-                <div class="tech"><span class="tag">Arduino</span><span class="tag">RTC</span><span class="tag">PCB Fabrication</span></div>
-                <div style="margin-top:8px"><a class="ghost" href="#">View photos & source</a></div>
-              </div>
-              <div style="text-align:center"><img src="C:\Users\KHUSHWANT MAURYA\Desktop\portfolio\Project_and_myPics\IMG_20250522_054622_275.jpg" alt="Digital Clock" style="width:100%;border-radius:8px"></div>
-            </article>
-
-            <article class="project">
-              <div>
-                <h3>Function Generator using Op-Amps</h3>
-                <p>Analog function generator producing sine, triangle and square outputs using op-amps; used for lab experiments and signal conditioning learning.</p>
-                <div class="tech"><span class="tag">Analog</span><span class="tag">Op-Amp</span></div>
-                <div style="margin-top:8px"><a class="ghost" href="#">Schematic & report</a></div>
-              </div>
-              <div style="text-align:center"><img src="C:\Users\KHUSHWANT MAURYA\Desktop\portfolio\Project_and_myPics\1743007880797.jpg" alt="Function Generator" style="width:100%;border-radius:8px"></div>
-            </article>
-
-          </div>
-        </section>
-
-        <section class="card" style="margin-top:var(--gap)">
-          <h2>Certificates & Awards</h2>
-          <p style="color:var(--muted);margin-top:6px">Click any certificate to open the full scanned certificate or hosted link. (Replace the placeholder images and links with your actual certificate files—I'll show how below.)</p>
-          <div class="cert-grid" id="cert-grid">
-            <!-- Example certificate placeholders: Replace href with actual certificate URLs, e.g. certificates/nimesha_first.pdf -->
-            <a class="cert" href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:be5574f4-1925-4eb7-8af5-9e737f2754a6" target="_blank"><img src="images/cert_nimesha.jpg" alt="Nimesha Hackathon Certificate"></a>
-            <a class="cert" href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:d34e09cb-4c2d-474d-8d0e-e596652f719b" target="_blank"><img src="images/cert_aravalli.jpg" alt="Aravalli Certificate"></a>
-            <a class="cert" href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:57479303-8839-48e3-a852-b8a743b99377" target="_blank"><img src="images/cert_msit.jpg" alt="MSIT Certificate"></a>
-            <a class="cert" href="certificates/iic_ideathon_third.pdf" target="_blank"><img src="images/cert_iic.jpg" alt="IIC Certificate"></a>
-          </div>
-          <p style="color:var(--muted);font-size:13px;margin-top:10px">Achievements listed on resume include NTSC clearance and multiple hackathon prizes. See resume in the contact box.</p>
-        </section>
-
-      </main>
-
-      <aside>
-        <div class="card">
-          <div class="profile-pic">KM</div>
-
-          <div style="margin-top:12px">
-            <strong>Student • Embedded Systems & IoT</strong>
-            <p style="color:var(--muted);margin-top:6px;font-size:13px">J. C. Bose University of Science & Technology, YMCA — 5th Semester • Electronics (IoT)</p>
-          </div>
-
-          <div class="socials">
-            <a href="https://www.linkedin.com/in/khushwant-maurya/" target="_blank">LinkedIn</a>
-            <a href="https://github.com/khushwanmaurya" target="_blank">GitHub</a>
-            <a href="https://www.youtube.com/channel/UC4uo_xUBZxcucsryk6C2rtQ" target="_blank">YouTube</a>
-          </div>
-
-          <div style="margin-top:10px">
-            <div class="contact-row">
-              <a class="btn" href="mailto:Khushwanmaurya@gmail.com">Email Me</a>
-            </div>
-            <p style="color:var(--muted);margin-top:10px;font-size:13px">Other channels:</p>
-            <div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">
-              <a class="ghost" href="https://www.youtube.com/@PyariPrakriTech" target="_blank">Pyari Prakriti (YouTube)</a>
-              <a class="ghost" href="https://www.instagram.com/khushwanmaurya/" target="_blank">Instagram</a>
-              <a class="ghost" href="https://x.com/KHUSHWATNMAURYA" target="_blank">X / Twitter</a>
-            </div>
-
-          </div>
-
-          <div style="margin-top:12px">
-            <strong>Resume</strong>
-            <p style="color:var(--muted);font-size:13px;margin:6px 0">Download my resume:</p>
-            <a class="btn" href="My_Resume.pdf" download>Download Resume (PDF)</a>
+          <div class="hero-meta">
+            <span id="hero-location">Faridabad, India</span>
+            <span class="meta-separator">/</span>
+            <span id="hero-education">J.C. Bose University · 2023–2027</span>
           </div>
         </div>
-
-        <div class="card" style="margin-top:var(--gap)">
-          <h3>Quick Tips for Recruiters</h3>
-          <ul style="color:var(--muted);line-height:1.6;margin:8px 0 0;padding-left:18px">
-            <li>Hardware-first embedded engineer — PCB, firmware, IoT.</li>
-            <li>Open-source projects with documented repos & demo videos.</li>
-            <li>Contact via email or LinkedIn to schedule demos.</li>
-          </ul>
+        <div class="hero-aside">
+          <div class="portrait-frame" id="portrait-frame">
+            <img id="profile-photo" alt="Portrait of Khushwant Maurya" hidden>
+            <div class="portrait-placeholder" id="portrait-placeholder"><span>KM</span><small>ENGINEERING<br>IN PROGRESS</small></div>
+            <div class="portrait-caption"><span>BUILD. TEST. ITERATE.</span><span>01 — 04</span></div>
+          </div>
+          <div class="hero-note"><span class="note-line"></span><p>Turning ideas into working prototypes through experimentation, system integration and hands-on engineering.</p></div>
         </div>
+      </section>
 
-      </aside>
-    </div>
+      <section class="proof-strip" aria-label="Profile highlights" id="proof-strip">
+        <div class="proof-item"><strong>8+</strong><span>Hackathon awards<br>& recognitions</span></div>
+        <div class="proof-item"><strong>04</strong><span>National research<br>presentations</span></div>
+        <div class="proof-item"><strong>03</strong><span>Featured engineering<br>projects</span></div>
+        <div class="proof-item"><strong>02</strong><span>Industry<br>internship domains</span></div>
+      </section>
 
-    <footer>
-      <small>Portfolio built by Khushwant Maurya • Add this link to your LinkedIn Featured section.</small>
-    </footer>
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects with a purpose.</h2></div>
+          <p class="section-lede">A selection of embedded and IoT systems I have designed, built, tested and presented.</p>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite">
+          <div class="loading-card">Loading project portfolio…</div>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / INDUSTRY EXPERIENCE</p><h2>Learning in the real world.</h2></div>
+          <p class="section-lede">Hands-on exposure to embedded product development, industrial electrical systems and hardware validation.</p>
+        </div>
+        <div class="timeline" id="experience-list"><div class="loading-card">Loading experience…</div></div>
+      </section>
+
+      <section class="section research-section" id="research">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / RESEARCH & PRESENTATIONS</p><h2>Ideas beyond the prototype.</h2></div>
+          <p class="section-lede">Research posters and technical presentations connecting practical engineering with wider applications.</p>
+        </div>
+        <div class="research-grid" id="research-list"><div class="loading-card">Loading research…</div></div>
+      </section>
+
+      <section class="section events-section" id="events">
+        <div class="section-heading">
+          <div><p class="eyebrow">04 / EVENTS & TRAINING</p><h2>Learning by taking part.</h2></div>
+          <p class="section-lede">Workshops, technical training programmes, seminars and other experiences beyond formal projects.</p>
+        </div>
+        <div class="research-grid" id="events-list"><div class="loading-card">Loading events…</div></div>
+      </section>
+
+      <section class="section recognition-section" id="recognition">
+        <div class="section-heading">
+          <div><p class="eyebrow">05 / RECOGNITION</p><h2>Milestones that matter.</h2></div>
+          <p class="section-lede">Recognition from hackathons, university competitions and technical events.</p>
+        </div>
+        <div class="awards-list" id="awards-list"><div class="loading-card">Loading recognition…</div></div>
+      </section>
+
+      <section class="section certificates-section" id="certificates">
+        <div class="section-heading">
+          <div><p class="eyebrow">06 / CERTIFICATES & MEMBERSHIPS</p><h2>Learning, documented.</h2></div>
+          <p class="section-lede">Professional memberships and courses. Open a credential when its document or verification link is available.</p>
+        </div>
+        <div class="certificate-grid" id="certificate-list"><div class="loading-card">Loading certificates…</div></div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-main">
+          <p class="eyebrow">07 / ABOUT</p>
+          <h2>Curious by nature.<br><em>Practical by design.</em></h2>
+          <div class="about-copy" id="about-copy"><p>I am a B.Tech student in Electronics (Internet of Things) at J.C. Bose University of Science & Technology, YMCA. I enjoy working across the boundary between hardware and software: understanding a problem, designing the circuit, writing firmware, integrating the system and testing it in the real world.</p></div>
+          <div class="leadership-block"><h3>Leadership & community</h3><div id="leadership-list" class="leadership-list"></div></div>
+        </div>
+        <div class="about-side">
+          <div class="skills-panel"><p class="eyebrow">TOOLKIT</p><div id="skills-list"><span class="skill-chip">Embedded C</span><span class="skill-chip">ESP32</span><span class="skill-chip">STM32</span><span class="skill-chip">KiCad</span><span class="skill-chip">EasyEDA</span></div></div>
+          <div class="education-panel"><p class="eyebrow">EDUCATION</p><h3 id="degree-title">B.Tech · Electronics (IoT)</h3><p id="degree-school">J.C. Bose University of Science & Technology, YMCA</p><div class="education-meta"><span id="degree-years">2023–2027</span><span id="degree-location">Faridabad, India</span></div></div>
+          <div class="languages-panel"><p class="eyebrow">LANGUAGES</p><div id="languages-list" class="language-list"></div></div>
+        </div>
+      </section>
+
+      <section class="contact-band" id="contact">
+        <div><p class="eyebrow">HAVE A PROJECT, OPPORTUNITY OR IDEA?</p><h2>Let’s make something<br><em>meaningful.</em></h2></div>
+        <div class="contact-actions"><a class="button button-light" id="email-cta" href="mailto:khushwanmaurya@gmail.com">Email me <span aria-hidden="true">↗</span></a><div class="social-links" id="social-links"><a href="https://github.com/khushwanmaurya" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/khushwant-maurya/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="wordmark footer-mark" href="#top"><span class="wordmark-mark">KM</span><span>KHUSHWANT<br><small>MAURYA</small></span></a><p>Designed to document the work, the learning and everything still being built.</p><div class="footer-right"><a href="/admin/" rel="nofollow">Manage portfolio</a><span>© <span id="current-year">2026</span> Khushwant Maurya</span></div></footer>
   </div>
-
   <script>
-    // Small client-side helpers to make it easy to replace placeholder links later
-    document.addEventListener('DOMContentLoaded', ()=>{
-      // If images or cert files are missing, replace with subtle placeholders
-      const imgs = document.querySelectorAll('img');
-      imgs.forEach(img=>{
-        img.onerror = ()=>{ img.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240"><rect width="100%" height="100%" fill="%23071a2a"/><text x="50%" y="50%" font-size="18" fill="%239fb0bf" text-anchor="middle" dominant-baseline="middle">Placeholder image</text></svg>'; };
-      });
-
-      // Example: dynamically set certificate links (if you want to fetch from an API later)
-      // const certGrid = document.getElementById('cert-grid');
-      // fetch('/api/certs').then(r=>r.json()).then(list=>{ /* populate certGrid */ });
-    });
+    (async () => {
+      async function decompress(path) {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error(`Could not load ${path}`);
+        return new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).text();
+      }
+      try {
+        const css = await decompress('/styles.css.gz');
+        const style = document.createElement('style');
+        style.textContent = css;
+        document.head.appendChild(style);
+        const js = await decompress('/app.js.gz');
+        const script = document.createElement('script');
+        script.textContent = js;
+        document.body.appendChild(script);
+      } catch (error) {
+        console.error('Portfolio assets failed to load:', error);
+      }
+    })();
   </script>
-
 </body>
 </html>

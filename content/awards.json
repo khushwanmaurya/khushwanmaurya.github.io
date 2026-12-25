@@ -1,0 +1,11 @@
+{
+  "awards": [
+    {"title": "1st Prize — Nimesha Hardware Hackathon", "organisation": "GGSIPU", "year": "", "prize": "$600 / approx. ₹52,000", "visible": true},
+    {"title": "1st Prize — IDEATHON 2026", "organisation": "J.C. Bose University of Science & Technology", "year": "2026", "prize": "₹11,000", "visible": true},
+    {"title": "1st Prize — Aravali College Hackathon", "organisation": "Aravali College", "year": "", "prize": "₹1,100", "visible": true},
+    {"title": "3rd Prize — IIC Project Competition", "organisation": "J.C. Bose University of Science & Technology", "year": "", "prize": "₹5,000", "visible": true},
+    {"title": "3rd Prize — IEI Project Competition", "organisation": "Institution of Engineers (India)", "year": "", "prize": "₹3,500", "visible": true},
+    {"title": "2nd Prize — MSIT Envisage 4.0 Hackathon", "organisation": "MSIT", "year": "", "prize": "Goodies", "visible": true},
+    {"title": "Top 20 Finalist — NexHack National Hackathon", "organisation": "150+ participating teams", "year": "2025", "prize": "Top 20", "visible": true}
+  ]
+}
