@@ -1,22 +1,5 @@
 {
   "profile": {
-    "fullName": "Khushwant Maurya",
-    "heroIntro": "B.Tech student in Electronics (IoT) at J.C. Bose University of Science & Technology, building embedded hardware and connected systems. I work across microcontroller firmware, PCB design, sensor integration, HMI development and practical product validation.",
-    "location": "Faridabad, Haryana, India",
-    "email": "khushwanmaurya@gmail.com",
-    "profilePhoto": "/Project_and_myPics/khush_pic.jpg",
-    "resumeFile": "/My_Resume.pdf",
-    "about": "I am a B.Tech student in Electronics (Internet of Things) at J.C. Bose University of Science & Technology, YMCA. My work centres on hardware-first embedded systems: designing circuits and PCBs, developing microcontroller firmware, integrating sensors and communication interfaces, and validating complete prototypes.\n\nMy projects span connected healthcare, energy monitoring, embedded mobility and hands-on electronics. I have completed internships in embedded product development and industrial electrical systems, and presented research at national technical events. I enjoy taking an idea from system architecture through implementation, debugging, testing and demonstration.",
-    "github": "https://github.com/khushwanmaurya",
-    "linkedin": "https://www.linkedin.com/in/khushwant-maurya/",
-    "youtube": "https://www.youtube.com/@TechJunctionhub",
-    "instagram": "https://www.instagram.com/khushwanmaurya/",
-    "education": {
-      "degree": "B.Tech · Electronics (Internet of Things)",
-      "university": "J.C. Bose University of Science & Technology, YMCA",
-      "years": "2023–2027",
-      "location": "Faridabad, India"
-    },
     "skills": [
       {
         "group": "Embedded systems & firmware",
@@ -56,6 +39,8 @@
         ]
       }
     ],
+    "youtube": "https://www.youtube.com/@TechJunctionhub",
+    "github": "https://github.com/khushwanmaurya",
     "leadership": [
       "Founder & Administrator · EE (IoT) Brahmastra Drive",
       "Session Head · Vivekananda Manch",
@@ -64,13 +49,30 @@
       "Member · Technophilia Technical Club",
       "Member · Samarpan — The Technophilia Club for Electronics"
     ],
+    "resumeOnePage": "/assets/uploads/khushwant_maurya_onepage_resume.pdf",
+    "education": {
+      "degree": "B.Tech · Electronics (Internet of Things)",
+      "university": "J.C. Bose University of Science & Technology, YMCA",
+      "years": "2023–2027",
+      "location": "Faridabad, India"
+    },
+    "profilePhoto": "/assets/uploads/khushwant_image_pass.jpeg",
+    "resumeFile": "/My_Resume.pdf",
+    "about": "I am a B.Tech student in Electronics (Internet of Things) at J.C. Bose University of Science & Technology, YMCA. My work centres on hardware-first embedded systems: designing circuits and PCBs, developing microcontroller firmware, integrating sensors and communication interfaces, and validating complete prototypes.\n\nMy projects span connected healthcare, energy monitoring, embedded mobility and hands-on electronics. I have completed internships in embedded product development and industrial electrical systems, and presented research at national technical events. I enjoy taking an idea from system architecture through implementation, debugging, testing and demonstration.",
+    "heroHeadline": "I build connected hardware that",
+    "heroIntro": "B.Tech student in Electronics (IoT) at J.C. Bose University of Science & Technology, building embedded hardware and connected systems. I work across microcontroller firmware, PCB design, sensor integration, HMI development and practical product validation.",
+    "instagram": "https://www.instagram.com/khushwanmaurya/",
+    "location": "Faridabad, Haryana, India",
+    "heroHeadlineAccent": "solves real problems.",
+    "fullName": "Khushwant Maurya",
     "languages": [
       "English",
       "Hindi",
       "German (A1)"
     ],
-    "heroHeadline": "I build connected hardware that",
-    "heroHeadlineAccent": "solves real problems.",
+    "email": "khushwanmaurya@gmail.com",
+    "resumeDetailed": "/assets/uploads/khushwant_maurya-_detailed-embedded-systems.pdf",
+    "linkedin": "https://www.linkedin.com/in/khushwant-maurya/",
     "stats": [
       {
         "value": "8+",
@@ -88,22 +90,26 @@
         "value": "₹45K",
         "label": "IEI project funding (certificate to add)"
       }
-    ],
-    "resumeDetailed": "/My_Resume.pdf",
-    "resumeOnePage": "/assets/resumes/Khushwant_Maurya_Resume_OnePage.pdf"
+    ]
   },
   "projects": [
     {
-      "title": "IoT-based Smart Medicine Dispenser",
-      "category": "Healthcare automation",
-      "team": "Team of 2 · Mentor: Dr. Rohit Tripathi",
-      "featured": true,
-      "visible": true,
-      "summary": "An ESP32-based healthcare automation prototype combining real-time scheduling, servo-driven dispensing, embedded peripherals, a custom PCB and a Flutter mobile application for remotely managing medication schedules.",
       "challenge": "Develop a compact, multi-compartment medicine dispenser that supports scheduled medication delivery, clear patient/caretaker feedback and remote schedule management.",
-      "contribution": "Contributed to the embedded firmware, hardware-software integration, peripheral interfacing, PCB design, debugging and mobile application integration as part of a two-member team.",
-      "implementation": "Integrated ESP32, RTC-based scheduling, servo actuation, RFID and sensor interfaces, LCD and buzzer feedback, and a Flutter mobile app. Designed and tested custom PCB hardware using KiCad/EasyEDA and carried out assembly, debugging and validation. The latest prototype evolved from the earlier fifth-semester build.",
-      "outcome": "The project became a flagship healthcare automation prototype, receiving recognition at hackathons and being presented at national technical events. This is an academic prototype, not a certified medical device.",
+      "liveUrl": "https://youtu.be/WCXi2GieFeE?si=LPLbEoTixwrba8Du",
+      "publicationUrl": "",
+      "coverImage": "/assets/uploads/img_20261203_131816_339.jpg",
+      "visualCaption": "ESP32 / RTC / SERVO\nSCHEDULING / MOBILE APP",
+      "summary": "An ESP32-based healthcare automation prototype combining real-time scheduling, servo-driven dispensing, embedded peripherals, a custom PCB and a Flutter mobile application for remotely managing medication schedules.",
+      "extraLinks": [
+        {
+          "label": "Earlier fifth-semester prototype",
+          "url": "https://youtu.be/ox_g9S6LETk?si=UccwWTOLyHQwTmOB"
+        },
+        {
+          "label": "Project theory and walkthrough",
+          "url": "https://youtu.be/ryT9PxAVA-g?si=AOWQ8v0d4pLCRODD"
+        }
+      ],
       "technologies": [
         "ESP32",
         "Embedded C",
@@ -114,38 +120,29 @@
         "MQTT / IoT",
         "RFID"
       ],
-      "visualCaption": "ESP32 / RTC / SERVO\nSCHEDULING / MOBILE APP",
-      "coverImage": "/Project_and_myPics/IMG-20251017-WA0020.jpg",
+      "featured": true,
       "imageAlt": "Aarogya Catalysts IoT medicine dispenser prototype",
+      "contribution": "Contributed to the embedded firmware, hardware-software integration, peripheral interfacing, PCB design, debugging and mobile application integration as part of a two-member team.",
+      "visible": true,
+      "outcome": "The project became a flagship healthcare automation prototype, receiving recognition at hackathons and being presented at national technical events. This is an academic prototype, not a certified medical device.",
       "gallery": [
-        "/Project_and_myPics/IMG-20251017-WA0020.jpg"
+        "/Project_and_myPics/IMG-20251017-WA0020.jpg",
+        "/assets/uploads/iot-smart-medicine-dispenser-showcase.png"
       ],
-      "repoUrl": "https://github.com/khushwanmaurya/Aarogya_Catalysts",
+      "implementation": "Integrated ESP32, RTC-based scheduling, servo actuation, RFID and sensor interfaces, LCD and buzzer feedback, and a Flutter mobile app. Designed and tested custom PCB hardware using KiCad/EasyEDA and carried out assembly, debugging and validation. The latest prototype evolved from the earlier fifth-semester build.",
       "videoUrl": "https://youtu.be/WCXi2GieFeE?si=LPLbEoTixwrba8Du",
-      "liveUrl": "",
-      "publicationUrl": "",
-      "extraLinks": [
-        {
-          "label": "Earlier fifth-semester prototype",
-          "url": "https://youtu.be/ox_g9S6LETk?si=UccwWTOLyHQwTmOB"
-        },
-        {
-          "label": "Project theory and walkthrough",
-          "url": "https://youtu.be/ryT9PxAVA-g?si=AOWQ8v0d4pLCRODD"
-        }
-      ]
+      "title": "IoT-based Smart Medicine Dispenser",
+      "repoUrl": "https://github.com/khushwanmaurya/Aarogya_Catalysts",
+      "team": "Team of 2 · Mentor: Dr. Rohit Tripathi",
+      "category": "Healthcare automation"
     },
     {
-      "title": "Smart Energy Meter — IoT",
-      "category": "Energy monitoring",
-      "team": "Individual project · Mentor: Prashant Kumar",
-      "featured": false,
-      "visible": true,
-      "summary": "An ESP32-based monitoring and automation system for measuring electrical parameters and presenting live data through a Wi-Fi-connected dashboard.",
       "challenge": "Acquire voltage and current measurements, calculate useful electrical parameters and use motion detection to automate a connected load.",
-      "contribution": "Designed and integrated the sensing hardware, firmware, display, relay-control logic and wireless data flow.",
-      "implementation": "Interfaced ZMPT101B voltage and SCT-013 current sensors, PIR sensing, relay control and a 16×2 I2C LCD. Developed Embedded C firmware for ADC processing, power calculations, Wi-Fi communication and HTTP/JSON data transfer.",
-      "outcome": "Built a practical IoT energy-monitoring prototype combining electrical measurement, local display, motion-based switching and remote data visibility.",
+      "liveUrl": "https://youtu.be/HE8u3w8vODk?si=CspDeVd8ehqmyPC7",
+      "publicationUrl": "",
+      "coverImage": "/assets/uploads/p08a-smart-campus-energy-meter.jpg",
+      "visualCaption": "VOLTAGE / CURRENT\nMEASUREMENT / CONTROL",
+      "summary": "An ESP32-based monitoring and automation system for measuring electrical parameters and presenting live data through a Wi-Fi-connected dashboard.",
       "technologies": [
         "ESP32",
         "ZMPT101B",
@@ -156,26 +153,26 @@
         "HTTP / JSON",
         "Embedded C"
       ],
-      "visualCaption": "VOLTAGE / CURRENT\nMEASUREMENT / CONTROL",
-      "coverImage": "",
+      "featured": false,
       "imageAlt": "Smart energy meter prototype",
+      "contribution": "Designed and integrated the sensing hardware, firmware, display, relay-control logic and wireless data flow.",
+      "visible": true,
+      "outcome": "Built a practical IoT energy-monitoring prototype combining electrical measurement, local display, motion-based switching and remote data visibility.",
       "gallery": [],
-      "repoUrl": "https://github.com/khushwanmaurya/Smart-Energy-Meter-IoT",
+      "implementation": "Interfaced ZMPT101B voltage and SCT-013 current sensors, PIR sensing, relay control and a 16×2 I2C LCD. Developed Embedded C firmware for ADC processing, power calculations, Wi-Fi communication and HTTP/JSON data transfer.",
       "videoUrl": "https://youtu.be/HE8u3w8vODk?si=CspDeVd8ehqmyPC7",
-      "liveUrl": "",
-      "publicationUrl": ""
+      "title": "Smart Energy Meter — IoT",
+      "repoUrl": "https://github.com/khushwanmaurya/Smart-Energy-Meter-IoT",
+      "team": "Individual project · Mentor: Prashant Kumar",
+      "category": "Energy monitoring"
     },
     {
-      "title": "Digital Clock — Custom 7-Segment Display",
-      "category": "Embedded hardware & PCB fabrication",
-      "team": "Individual project",
-      "featured": false,
-      "visible": true,
-      "summary": "A digital clock built around an Arduino Nano and DS3231 real-time clock, using a custom common-anode seven-segment display and a hand-fabricated PCB.",
       "challenge": "Build a standalone timekeeping device with a clear display and a practical method for setting the time.",
-      "contribution": "Designed the circuit and PCB, fabricated the board using toner-transfer methods, integrated the RTC and developed the button-based time-setting interface.",
-      "implementation": "Arduino Nano, DS3231 RTC, custom common-anode seven-segment display, push-button interface and a toner-transfer PCB.",
-      "outcome": "A working standalone clock demonstrating embedded timing, display driving, PCB design and hands-on fabrication.",
+      "liveUrl": "",
+      "publicationUrl": "",
+      "coverImage": "/assets/uploads/p10a-digital-clock-custom-pcb.jpg",
+      "visualCaption": "ARDUINO / DS3231\nCUSTOM DISPLAY / PCB",
+      "summary": "A digital clock built around an Arduino Nano and DS3231 real-time clock, using a custom common-anode seven-segment display and a hand-fabricated PCB.",
       "technologies": [
         "Arduino Nano",
         "DS3231 RTC",
@@ -183,26 +180,32 @@
         "PCB Fabrication",
         "Embedded C"
       ],
-      "visualCaption": "ARDUINO / DS3231\nCUSTOM DISPLAY / PCB",
-      "coverImage": "/Project_and_myPics/IMG_20250522_054622_275.jpg",
+      "featured": false,
       "imageAlt": "Custom digital clock project",
+      "contribution": "Designed the circuit and PCB, fabricated the board using toner-transfer methods, integrated the RTC and developed the button-based time-setting interface.",
+      "visible": true,
+      "outcome": "A working standalone clock demonstrating embedded timing, display driving, PCB design and hands-on fabrication.",
       "gallery": [],
-      "repoUrl": "",
+      "implementation": "Arduino Nano, DS3231 RTC, custom common-anode seven-segment display, push-button interface and a toner-transfer PCB.",
       "videoUrl": "https://youtu.be/1aytkT7s9E8?si=IqQ08uLzTD6At5r_",
-      "liveUrl": "",
-      "publicationUrl": ""
+      "title": "Digital Clock — Custom 7-Segment Display",
+      "repoUrl": "",
+      "team": "Individual project",
+      "category": "Embedded hardware & PCB fabrication"
     },
     {
-      "title": "AI & IoT Powered Elephant Movement Detection & Prevention of HEC — SIH25167",
-      "category": "Smart India Hackathon · Human–Elephant Conflict",
-      "team": "SIH problem statement · Project presentation",
-      "featured": false,
-      "visible": true,
-      "summary": "An AI- and IoT-oriented solution concept developed around Smart India Hackathon problem statement SIH25167, focused on elephant movement detection and reducing human–elephant conflict.",
       "challenge": "Explore how sensing, connected monitoring and timely alerts can support prevention of human–elephant conflict.",
-      "contribution": "Worked on the SIH problem statement and project concept, bringing together the project explanation and technical demonstration.",
-      "implementation": "See the linked project presentation for the system concept, problem framing and demonstration.",
-      "outcome": "Presented as a Smart India Hackathon problem statement project. Keep this project distinct from the autonomous vehicle system described elsewhere in the detailed résumé.",
+      "liveUrl": "",
+      "publicationUrl": "",
+      "coverImage": "",
+      "visualCaption": "SENSORS / MOTION\nCONTROL / TELEMETRY",
+      "summary": "An AI- and IoT-oriented solution concept developed around Smart India Hackathon problem statement SIH25167, focused on elephant movement detection and reducing human–elephant conflict.",
+      "extraLinks": [
+        {
+          "label": "Problem statement explanation",
+          "url": "https://youtu.be/Zx-i8s5OGcU?si=Nv4q28Et-pyp0Dgv"
+        }
+      ],
       "technologies": [
         "SIH25167",
         "AI / IoT",
@@ -210,58 +213,51 @@
         "Human–Elephant Conflict",
         "Monitoring"
       ],
-      "visualCaption": "SENSORS / MOTION\nCONTROL / TELEMETRY",
-      "coverImage": "",
+      "featured": false,
       "imageAlt": "Smart autonomous vehicle prototype",
+      "contribution": "Worked on the SIH problem statement and project concept, bringing together the project explanation and technical demonstration.",
+      "visible": true,
+      "outcome": "Presented as a Smart India Hackathon problem statement project. Keep this project distinct from the autonomous vehicle system described elsewhere in the detailed résumé.",
       "gallery": [],
-      "repoUrl": "",
+      "implementation": "See the linked project presentation for the system concept, problem framing and demonstration.",
       "videoUrl": "https://youtu.be/Zx-i8s5OGcU?si=texSGMbT0Hv5_Erz",
-      "liveUrl": "",
-      "publicationUrl": "",
-      "extraLinks": [
-        {
-          "label": "Problem statement explanation",
-          "url": "https://youtu.be/Zx-i8s5OGcU?si=Nv4q28Et-pyp0Dgv"
-        }
-      ]
+      "title": "AI & IoT Powered Elephant Movement Detection & Prevention of HEC — SIH25167",
+      "repoUrl": "",
+      "team": "SIH problem statement · Project presentation",
+      "category": "Smart India Hackathon · Human–Elephant Conflict"
     },
     {
-      "title": "Cable Specimen — SIH Participation",
-      "category": "Electrical engineering / SIH",
-      "team": "Competition participation",
-      "featured": false,
-      "visible": true,
-      "summary": "A cable specimen project prepared as part of Smart India Hackathon participation, documented through a short project video.",
       "challenge": "Translate a cable specimen requirement into a presentable technical demonstration.",
-      "contribution": "Participated in preparing and documenting the cable specimen project and its demonstration.",
-      "implementation": "See the linked video for the specimen and project walkthrough.",
-      "outcome": "A technical participation artefact to complement the main embedded and IoT project portfolio.",
+      "liveUrl": "",
+      "publicationUrl": "",
+      "coverImage": "",
+      "visualCaption": "CABLE SPECIMEN\nSIH / TECHNICAL BUILD",
+      "summary": "A cable specimen project prepared as part of Smart India Hackathon participation, documented through a short project video.",
       "technologies": [
         "Electrical Engineering",
         "Cable Specimen",
         "Technical Demonstration",
         "SIH"
       ],
-      "visualCaption": "CABLE SPECIMEN\nSIH / TECHNICAL BUILD",
-      "coverImage": "",
+      "featured": false,
       "imageAlt": "Cable specimen project",
+      "contribution": "Participated in preparing and documenting the cable specimen project and its demonstration.",
+      "visible": true,
+      "outcome": "A technical participation artefact to complement the main embedded and IoT project portfolio.",
       "gallery": [],
-      "repoUrl": "",
+      "implementation": "See the linked video for the specimen and project walkthrough.",
       "videoUrl": "https://youtu.be/Aqyjc61sweA?si=6jjUtwJCD32wBGE8",
-      "liveUrl": "",
-      "publicationUrl": ""
+      "title": "Cable Specimen — SIH Participation",
+      "repoUrl": "",
+      "team": "Competition participation",
+      "category": "Electrical engineering / SIH"
     },
     {
-      "title": "Smart Autonomous Vehicle — Embedded IoT & Multi-Sensor System",
-      "category": "Autonomous mobility",
-      "team": "Individual project · Mentor: Dr. Rohit Tripathi",
-      "featured": false,
-      "visible": true,
-      "summary": "A four-wheel ESP32-based autonomous vehicle prototype integrating multiple sensors, motor control, wireless communication and a Wi-Fi monitoring dashboard.",
       "challenge": "Combine sensing, motion control, communication and safety functions within one mobile embedded platform.",
-      "contribution": "Developed the system architecture and prototype, integrated sensing and motor-control subsystems and built the web dashboard for monitoring and control.",
-      "implementation": "Integrated ESP32, ultrasonic sensors, MPU6050, ESP32-CAM, GSM/GPRS communication and L298N motor control. Implemented obstacle detection, emergency stop, telemetry and Wi-Fi dashboard features; designed the circuit architecture in KiCad.",
-      "outcome": "Demonstrated embedded control, multi-sensor perception, wireless communication and browser-based monitoring in a working vehicle prototype.",
+      "liveUrl": "",
+      "publicationUrl": "",
+      "coverImage": "",
+      "summary": "A four-wheel ESP32-based autonomous vehicle prototype integrating multiple sensors, motor control, wireless communication and a Wi-Fi monitoring dashboard.",
       "technologies": [
         "ESP32",
         "MPU6050",
@@ -272,39 +268,44 @@
         "KiCad",
         "Web Dashboard"
       ],
-      "coverImage": "",
+      "featured": false,
       "imageAlt": "Smart autonomous vehicle prototype",
+      "contribution": "Developed the system architecture and prototype, integrated sensing and motor-control subsystems and built the web dashboard for monitoring and control.",
+      "visible": true,
+      "outcome": "Demonstrated embedded control, multi-sensor perception, wireless communication and browser-based monitoring in a working vehicle prototype.",
       "gallery": [],
-      "repoUrl": "https://github.com/khushwanmaurya/smart-autonomous-vehicle-esp32",
+      "implementation": "Integrated ESP32, ultrasonic sensors, MPU6050, ESP32-CAM, GSM/GPRS communication and L298N motor control. Implemented obstacle detection, emergency stop, telemetry and Wi-Fi dashboard features; designed the circuit architecture in KiCad.",
       "videoUrl": "",
-      "liveUrl": "",
-      "publicationUrl": ""
+      "title": "Smart Autonomous Vehicle — Embedded IoT & Multi-Sensor System",
+      "repoUrl": "https://github.com/khushwanmaurya/smart-autonomous-vehicle-esp32",
+      "team": "Individual project · Mentor: Dr. Rohit Tripathi",
+      "category": "Autonomous mobility"
     },
     {
-      "title": "Function Generator using Op-Amps",
-      "category": "Analog electronics",
-      "team": "Individual project",
-      "featured": false,
-      "visible": true,
-      "summary": "An analog function generator designed to produce sine, triangular and square-wave outputs using operational amplifiers.",
       "challenge": "Explore waveform generation and signal conditioning through a practical analog circuit.",
-      "contribution": "Designed and assembled the circuit, tested the waveform outputs and used the build to reinforce analog electronics concepts.",
-      "implementation": "Operational-amplifier stages configured for waveform generation and signal conditioning.",
-      "outcome": "A lab-oriented analog electronics build demonstrating circuit design, practical assembly and test-based learning.",
+      "liveUrl": "",
+      "publicationUrl": "",
+      "coverImage": "/Project_and_myPics/1743007880797.jpg",
+      "visualCaption": "OP-AMP / ANALOG\nSIGNAL GENERATION",
+      "summary": "An analog function generator designed to produce sine, triangular and square-wave outputs using operational amplifiers.",
       "technologies": [
         "Operational Amplifiers",
         "Analog Electronics",
         "Waveform Generation",
         "Circuit Design"
       ],
-      "visualCaption": "OP-AMP / ANALOG\nSIGNAL GENERATION",
-      "coverImage": "/Project_and_myPics/1743007880797.jpg",
+      "featured": false,
       "imageAlt": "Op-amp function generator project",
+      "contribution": "Designed and assembled the circuit, tested the waveform outputs and used the build to reinforce analog electronics concepts.",
+      "visible": true,
+      "outcome": "A lab-oriented analog electronics build demonstrating circuit design, practical assembly and test-based learning.",
       "gallery": [],
-      "repoUrl": "",
+      "implementation": "Operational-amplifier stages configured for waveform generation and signal conditioning.",
       "videoUrl": "",
-      "liveUrl": "",
-      "publicationUrl": ""
+      "title": "Function Generator using Op-Amps",
+      "repoUrl": "",
+      "team": "Individual project",
+      "category": "Analog electronics"
     }
   ],
   "experience": [
@@ -540,132 +541,132 @@
   ],
   "certificates": [
     {
+      "detail": "",
+      "visible": true,
+      "score": "",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "/Certificate_pdf/MSIT_Envisage4.0.pdf",
+      "credentialUrl": "",
       "title": "2nd Prize — MSIT Envisage 4.0 Hackathon",
       "issuer": "MSIT",
       "type": "Award certificate",
-      "detail": "",
-      "description": "Certificate for the second-prize result at MSIT Envisage 4.0.",
-      "validity": "",
-      "score": "",
-      "credentialUrl": "",
-      "documentFile": "/Certificate_pdf/MSIT_Envisage4.0.pdf",
-      "previewImage": "",
-      "visible": true
+      "description": "Certificate for the second-prize result at MSIT Envisage 4.0."
     },
     {
+      "detail": "",
+      "visible": true,
+      "score": "",
+      "validity": "",
+      "previewImage": "/Certificates_Pics/aravali_ideathon_certificate.jpg",
+      "documentFile": "/Certificate_pdf/Aravali_ideathon.pdf",
+      "credentialUrl": "",
       "title": "1st Prize — Aravali IDEATHON",
       "issuer": "Aravali College",
       "type": "Award certificate",
-      "detail": "",
-      "description": "Certificate for first prize at the Aravali IDEATHON.",
-      "validity": "",
-      "score": "",
-      "credentialUrl": "",
-      "documentFile": "/Certificate_pdf/Aravali_ideathon.pdf",
-      "previewImage": "/Certificates_Pics/aravali_ideathon_certificate.jpg",
-      "visible": true
+      "description": "Certificate for first prize at the Aravali IDEATHON."
     },
     {
+      "detail": "",
+      "visible": true,
+      "score": "",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "/Certificate_pdf/Nimesha_Hackathon.pdf",
+      "credentialUrl": "",
       "title": "1st Prize — Nimesha Hardware Hackathon",
       "issuer": "GGSIPU",
       "type": "Award certificate",
-      "detail": "",
-      "description": "Certificate for the first-prize result at the Nimesha Hardware Hackathon.",
-      "validity": "",
-      "score": "",
-      "credentialUrl": "",
-      "documentFile": "/Certificate_pdf/Nimesha_Hackathon.pdf",
-      "previewImage": "",
-      "visible": true
+      "description": "Certificate for the first-prize result at the Nimesha Hardware Hackathon."
     },
     {
+      "detail": "Valid until February 2032",
+      "visible": true,
+      "score": "",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "Student Member — Institution of Engineers (India)",
       "issuer": "IEI · Professional Membership",
       "type": "Membership",
-      "detail": "Valid until February 2032",
-      "description": "Student membership of the Institution of Engineers (India). Upload the membership proof scan to enable a public evidence link.",
-      "validity": "",
-      "score": "",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Student membership of the Institution of Engineers (India). Upload the membership proof scan to enable a public evidence link."
     },
     {
+      "detail": "Valid through 2027",
+      "visible": true,
+      "score": "",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "Students’ Chapter Certificate of Membership",
       "issuer": "Institution of Engineers (India), Kolkata",
       "type": "Membership",
-      "detail": "Valid through 2027",
-      "description": "Membership of the Students’ Chapter of IEI at J.C. Bose University.",
-      "validity": "",
-      "score": "",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Membership of the Students’ Chapter of IEI at J.C. Bose University."
     },
     {
+      "detail": "Aggregate: 52 / 100",
+      "visible": true,
+      "score": "52 / 100",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "Artificial Intelligence (AI) for Investments",
       "issuer": "NPTEL · IIT Kanpur",
       "type": "Course certificate",
-      "detail": "Aggregate: 52 / 100",
-      "description": "Completed the NPTEL course covering AI applications in financial analysis, prediction and investment decision-making. Upload the official certificate PDF or add the NPTEL verification URL.",
-      "validity": "",
-      "score": "52 / 100",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Completed the NPTEL course covering AI applications in financial analysis, prediction and investment decision-making. Upload the official certificate PDF or add the NPTEL verification URL."
     },
     {
+      "detail": "Aggregate: 67 / 100",
+      "visible": true,
+      "score": "67 / 100",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "Polymer Process Engineering",
       "issuer": "NPTEL · IIT Roorkee",
       "type": "Course certificate",
-      "detail": "Aggregate: 67 / 100",
-      "description": "Completed the NPTEL course on polymer materials, processing techniques and industrial applications. Upload the official certificate PDF or add the NPTEL verification URL.",
-      "validity": "",
-      "score": "67 / 100",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Completed the NPTEL course on polymer materials, processing techniques and industrial applications. Upload the official certificate PDF or add the NPTEL verification URL."
     },
     {
+      "detail": "Aggregate: 60 / 100",
+      "visible": true,
+      "score": "60 / 100",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "Operations and Supply Chain Management",
       "issuer": "NPTEL · IIT Madras",
       "type": "Course certificate",
-      "detail": "Aggregate: 60 / 100",
-      "description": "Completed the NPTEL course covering operations, logistics, inventory management and supply-chain optimisation. Upload the official certificate PDF or add the NPTEL verification URL.",
-      "validity": "",
-      "score": "60 / 100",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Completed the NPTEL course covering operations, logistics, inventory management and supply-chain optimisation. Upload the official certificate PDF or add the NPTEL verification URL."
     },
     {
+      "detail": "Aggregate: 69 / 100",
+      "visible": true,
+      "score": "69 / 100",
+      "validity": "",
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "Dairy and Food Process and Products Technology",
       "issuer": "NPTEL · IIT Kharagpur",
       "type": "Course certificate",
-      "detail": "Aggregate: 69 / 100",
-      "description": "Completed the NPTEL course on food processing, dairy technology, quality and production practices. Upload the official certificate PDF or add the NPTEL verification URL.",
-      "validity": "",
-      "score": "69 / 100",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Completed the NPTEL course on food processing, dairy technology, quality and production practices. Upload the official certificate PDF or add the NPTEL verification URL."
     },
     {
+      "detail": "₹45,000 project support",
+      "visible": true,
+      "previewImage": "",
+      "documentFile": "",
+      "credentialUrl": "",
       "title": "IEI Project Funding — ₹45,000",
       "issuer": "Institution of Engineers (India)",
       "type": "Project funding / grant",
-      "detail": "₹45,000 project support",
-      "description": "Upload the IEI funding sanction letter or certificate. Add the project name and award date before publishing.",
-      "credentialUrl": "",
-      "documentFile": "",
-      "previewImage": "",
-      "visible": true
+      "description": "Upload the IEI funding sanction letter or certificate. Add the project name and award date before publishing."
     }
   ]
 }
