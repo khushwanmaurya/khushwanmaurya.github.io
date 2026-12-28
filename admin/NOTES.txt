@@ -1,0 +1,6 @@
+This site uses Decap CMS 3.17+ with the Decap Turbo GitHub backend.
+Site ID: 1fbda577-0f4b-4622-9c35-d2ee48aec892
+Repository: khushwanmaurya/khushwanmaurya.github.io
+Branch: main
+Admin URL: https://khushwanmaurya.github.io/admin/
+Keep the Site ID private to the CMS configuration context; do not publish personal tokens.

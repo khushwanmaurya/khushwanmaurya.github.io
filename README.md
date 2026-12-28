@@ -1,80 +1,104 @@
-# Khushwant Maurya — Portfolio refresh
+# Khushwant Maurya — Embedded Systems & IoT Portfolio (2026)
 
-A responsive, project-led portfolio prepared for the existing GitHub Pages address:
+A project-led engineering portfolio built for the existing GitHub Pages address:
 
 **https://khushwanmaurya.github.io**
 
-The site is built with HTML, CSS and JavaScript. Portfolio content is stored in one editable JSON file at `content/portfolio.json`. Decap CMS provides a browser-based editor at `/admin/`, so you can add or update entries without modifying the website code.
+The design uses a warm editorial layout, Plus Jakarta Sans typography, a restrained olive accent, responsive project cards, animated reveal-on-scroll, a reading-progress indicator, and accessible reduced-motion behaviour. It is intentionally built around engineering evidence rather than a generic personal landing page.
 
-## Included in this package
+## Current sections
 
-- Responsive, dark editorial design for mobile and desktop.
-- Project case studies with challenge, contribution, implementation, outcome, photographs, repository and demo-video links.
-- Sections for internships, research presentations, events/training, awards, certificates, education, skills and leadership.
-- A profile editor for your introduction, portrait, contact links and résumé.
-- A Decap CMS administration page at `/admin/`.
-- Existing GitHub media reused by path: profile photograph, medicine-dispenser photograph, digital-clock photograph, function-generator photograph and three certificate PDFs.
+1. Hero profile and two separate résumé downloads.
+2. Selected projects with the requested demonstration-video order and source links.
+3. Three internship terms: two Embedded Systems Internships at Techno Trendz and the BCH Electric industrial internship.
+4. Four research / poster presentations.
+5. Hackathons, awards, debate and quiz recognition.
+6. Certificates, IEI professional memberships, IEI ₹45,000 project funding, NPTEL courses and training records.
+7. Education, technical toolkit, leadership, languages and contact.
 
-## One-time setup before the CMS can log in
+## Project video order
 
-GitHub Pages is static hosting. Decap Turbo provides sign-in and commits the changes you make in the editor back to the GitHub repository.
+- Latest IoT Smart Medicine Dispenser demonstration: https://youtu.be/WCXi2GieFeE?si=LPLbEoTixwrba8Du
+- Earlier fifth-semester Medicine Dispenser: https://youtu.be/ox_g9S6LETk?si=UccwWTOLyHQwTmOB
+- Smart Energy Meter: https://youtu.be/HE8u3w8vODk?si=CspDeVd8ehqmyPC7
+- DIY Digital Clock: https://youtu.be/1aytkT7s9E8?si=IqQ08uLzTD6At5r_
+- AI & IoT Elephant Movement / HEC SIH25167: https://youtu.be/Zx-i8s5OGcU?si=texSGMbT0Hv5_Erz
+- Cable Specimen: https://youtu.be/Aqyjc61sweA?si=6jjUtwJCD32wBGE8
 
-1. **Back up the existing repository first.** Download a ZIP of the current repository or create a backup branch. Preserve the existing `CNAME`, GitHub Actions workflows and all media folders.
-2. Open the repository that publishes the existing site: `khushwanmaurya/khushwanmaurya.github.io`.
-3. Upload the contents of this package (not the enclosing `khushwant_portfolio_refresh` folder) into the root of that same repository on its `main` branch. The existing root `index.html` will be replaced; keep all other existing media and certificate folders. Do not delete the existing `Project_and_myPics`, `Certificates_Pics`, `Certificate_pdf`, `My_Resume.pdf` or other files. The website continues to use the same domain and GitHub Pages settings.
-4. Open [Decap Turbo](https://turbo.decapcms.org/), create an account, and connect the GitHub account that owns this repository. Install/authorize the Decap Turbo GitHub App for this repository.
-5. In Decap Turbo, create a site with these settings:
-   - Repository: `khushwanmaurya/khushwanmaurya.github.io`
-   - Branch: `main`
-   - Config path: `admin/config.yml`
-   - Admin interface URL: `https://khushwanmaurya.github.io/admin/`
-6. The supplied `admin/config.yml` is already filled with your Site ID: `1fbda577-0f4b-4622-9c35-d2ee48aec892`. Do not replace it. Upload the package contents to `main` as described above.
-7. Invite your own email address as an editor in Decap Turbo. After GitHub Pages publishes the update, open **https://khushwanmaurya.github.io/admin/** and sign in.
+Additional channels and content:
+- TechJunctionhub: https://www.youtube.com/@TechJunctionhub
+- Shorts: https://www.youtube.com/@TechJunctionhub/shorts
+- LinkedIn: https://www.linkedin.com/in/khushwant-maurya/
+- GitHub: https://github.com/khushwanmaurya
 
-The Turbo backend uses the Site ID to identify your site. Do not add a GitHub personal access token, OAuth secret, or other private credential to this public repository. The GitHub connection in ChatGPT and the Decap Turbo CMS connection are two separate integrations.
+## Repository files
 
-## How to update the portfolio after setup
+- `index.html` — page structure and accessible navigation.
+- `styles.css` — responsive editorial visual system and motion.
+- `app.js` — loads content JSON and renders entries.
+- `content/portfolio.json` — all editable profile, projects, internships, research, events, awards and certificate metadata.
+- `admin/config.yml` and `admin/index.html` — Decap CMS setup.
+- `assets/resumes/` — detailed and one-page résumé PDFs.
+- `assets/uploads/` — destination folder for images and certificate files uploaded through CMS.
 
-Open `/admin/`, sign in and open **Portfolio Manager → All Portfolio Content**. That editor contains the profile and all content lists:
+## CMS workflow
 
-- **Add a project:** Add an entry under Projects. Fill in the overview, challenge, your own contribution, implementation, outcome, technologies, photographs, repository URL and demo-video URL. Mark only one project as featured to give it the larger card.
-- **Add a certificate:** Add an entry under Certificates & Memberships. Enter the issuer, title and description, upload the PDF, and optionally upload a preview image or add a verification URL.
-- **Add research or a presentation:** Add an entry under Research & Presentations. Include the event, date, mentor, short abstract and paper/poster link.
-- **Add an event or workshop:** Add an entry under Events & Training. You can list participation even if the event did not result in an award.
-- **Add an internship:** Add an entry under Internships & Experience and describe your actual responsibilities and tools.
-- **Update your profile or résumé:** Edit the Profile fields. Upload a new photograph or résumé PDF and update your education, skills, languages and social links.
-- **Add a demonstration video:** Upload the video to YouTube (or another stable video host) and paste its public URL into the project's demo-video field. Avoid committing large video files to the Git repository.
+The CMS is configured for Decap Turbo GitHub backend. The Site ID is already present in `admin/config.yml`; the site dashboard must continue to point to:
 
-Uploaded images and certificate PDFs are saved into `assets/uploads/` in your GitHub repository. The public website uses those paths after deployment; a separate storage account is not required for ordinary portfolio-sized files.
+- Repository: `khushwanmaurya/khushwanmaurya.github.io`
+- Branch: `main`
+- Config path: `admin/config.yml`
+- Admin URL: `https://khushwanmaurya.github.io/admin/`
 
-## Existing files reused by this design
+After deployment, open `https://khushwanmaurya.github.io/admin/`, sign in and use the Portfolio Manager. You can update the hero, two résumé links, project demonstrations, gallery, internship experience, research, training, awards and certificate evidence without editing code. CMS saves commit changes to the selected Git branch and trigger GitHub Pages deployment.
 
-- Profile photograph: `Project_and_myPics/khush_pic.jpg`
-- Medicine dispenser: `Project_and_myPics/IMG-20251017-WA0020.jpg`
-- Digital clock: `Project_and_myPics/IMG_20250522_054622_275.jpg`
-- Function generator: `Project_and_myPics/1743007880797.jpg`
-- Résumé: `/My_Resume.pdf`
-- Hackathon certificates: `Certificate_pdf/Nimesha_Hackathon.pdf`, `Certificate_pdf/Aravali_ideathon.pdf`, `Certificate_pdf/MSIT_Envisage4.0.pdf`
+## Certificate upload order / recommended filenames
 
-The smart autonomous vehicle and energy-meter project cards are ready for their own photographs and video links to be added from the editor.
+Upload official scans as PDF wherever possible. In the CMS, open **Portfolio Content & Evidence → Certificates, licences & memberships** and add a new record. Fill in title, issuer, type, validity / score / funding amount, description, upload PDF and (optionally) preview image or verification URL. Keep one record per credential.
 
-## Content accuracy checks before publishing
+Recommended files to upload in this order:
 
-The two résumé PDFs contain conflicting details, so ambiguous values have been omitted or kept broad:
+1. `IEI_Project_Funding_45000.pdf` — IEI funding / sanction certificate for ₹45,000.
+2. `IEI_Student_Membership.pdf` — IEI student professional membership (validity stated through Feb 2032 in the detailed résumé).
+3. `IEI_Students_Chapter_Membership.pdf` — Students’ Chapter certificate (stated valid through 2027).
+4. `NPTEL_AI_for_Investments_IIT_Kanpur.pdf` — 52/100.
+5. `NPTEL_Polymer_Process_Engineering_IIT_Roorkee.pdf` — 67/100.
+6. `NPTEL_Operations_Supply_Chain_IIT_Madras.pdf` — 60/100.
+7. `NPTEL_Dairy_Food_Process_IIT_Kharagpur.pdf` — 69/100.
+8. `Techno_Trendz_Internship_Jun_Jul_2026.pdf` — second internship certificate.
+9. `Techno_Trendz_Internship_Nov_Dec_2025.pdf` — first internship certificate.
+10. `BCH_Electric_Internship.pdf` — paid electrical wireman internship.
+11. `Counter_UAV_Training_Aug_2026.pdf` — 10-day training certificate.
+12. `Robotic_Operations_Application_40_Hours.pdf` — value-added course.
+13. `IDEATHON_2026_First_Prize.pdf` — award certificate.
+14. `IIC_Project_Competition_Third_Prize.pdf` — award certificate.
+15. `IEI_Project_Competition_Third_Prize.pdf` — award certificate.
+16. `NexHack_2025_Top_20.pdf` — finalist proof.
+17. `Debate_Quiz_Achievements.pdf` — only if consolidated proof exists.
 
-- CGPA appears as **7.24/10** in the six-page résumé and **7.5/10** in the one-page résumé. The website does not publish a CGPA.
-- Techno Trendz internship dates differ between the detailed and one-page résumé. The site uses the broad label **2025–2026** until exact periods are confirmed.
-- Smart Medicine Dispenser and Smart Autonomous Vehicle project date ranges differ. The cards do not publish start/end dates.
-- The detailed résumé lists separate IIC and IEI project-competition awards. Both are included once, avoiding the duplicated IEI entry in the one-page version.
+Already stored in the repository and linked:
+- `Certificate_pdf/Nimesha_Hackathon.pdf`
+- `Certificate_pdf/Aravali_ideathon.pdf`
+- `Certificate_pdf/MSIT_Envisage4.0.pdf`
 
-Please verify the disputed details before adding precise dates or CGPA. Avoid publishing your date of birth, full residential address, personal reference contact details or other information not needed in a professional portfolio.
+Only upload certificates for achievements actually issued. If there is no formal certificate, add an organiser result page or official event link instead of manufacturing proof.
 
-## Local preview (optional)
+## Résumé accuracy safeguards
 
-With Python installed, run this from the project directory:
+The supplied detailed and one-page résumés conflict on CGPA (7.24 vs 7.5), and some earlier internship/project dates also differ. The portfolio omits CGPA and avoids over-precise dates except where the detailed résumé lists exact dates. Please resolve the CGPA discrepancy before adding it to the public page. The Robotic Operations course period is also ambiguous in the detailed résumé (the dates span an unusually long period); confirm the certificate's actual issue date before replacing the neutral note.
 
-```bash
-python -m http.server 8000
-```
+The HEC/SIH25167 presentation link is kept distinct from the Smart Autonomous Vehicle portfolio entry because these are separate project descriptions in the material provided. Do not merge the technical details unless you verify they are the same system.
 
-Then visit `http://localhost:8000`. The page loads the compressed CSS and JavaScript assets and reads `content/portfolio.json`. The CMS login will not work locally until the Decap Turbo site is configured with the deployed site's admin URL.
+## Keep the public portfolio professional
+
+- Do not publish your date of birth, full residential address, personal phone numbers, reference contacts or private internship material.
+- The Techno Trendz Shorts are linked only as user-provided public videos; ensure company permission remains valid before featuring any clip.
+- Do not upload internal schematics, unreleased product files, confidential company data or third-party personal information.
+- Use project photos you own or have permission to publish. Add a short alt description for each photograph.
+
+## Deployment procedure
+
+1. Keep `main` as the production branch; this package is staged separately for review.
+2. Review and merge the GitHub pull request only after checking the preview and files.
+3. GitHub Pages will publish the updated site at the same domain.
+4. Keep the current domain and repository; no domain migration is required.
